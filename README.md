@@ -1,10 +1,10 @@
 ### Hey there! 👋
 
-I'm **Max**, a Systems Analysis and Development student based in Brazil.
+I'm **Max**, a Systems Analysis and Development student based in Brazil, with a technical background in web development.
 
-I enjoy building software, exploring new technologies and turning random ideas into actual projects.
+I'm interested in building efficient, maintainable software, with a particular focus on desktop applications, back-end development and open-source technologies.
 
-Currently obsessed with Rust and Tauri. I'm particularly interested in lightweight applications, performance and open-source software.
+I enjoy working with Rust and Tauri to build lightweight applications, while exploring different technologies and their trade-offs.
 
 *less bloat, more performance.*
 
@@ -41,9 +41,13 @@ Currently obsessed with Rust and Tauri. I'm particularly interested in lightweig
 ![VS Code](https://img.shields.io/badge/VS%20Code-181717?style=flat-square)
 ![Cloud Computing](https://img.shields.io/badge/Cloud%20Computing-181717?style=flat-square)
 
+**Selected project**
+
+[CompartScreen](https://github.com/maxvwll/compartscreen) — A lightweight peer-to-peer desktop application for screen sharing and communication, built with Rust and Tauri.
+
 **A little more about me:**
 
-- Interested in desktop and web development.
+- Interested in desktop and back-end development.
 - Exploring software architecture and cloud computing.
+- Practical experience through personal and collaborative projects.
 - Hobbies: gaming, coding and design.
-- Rust enjoyer, Electron avoider.
