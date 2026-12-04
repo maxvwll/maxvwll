@@ -7,6 +7,7 @@ I'm interested in building efficient, maintainable software, with a particular f
 I enjoy working with Rust and Tauri to build lightweight applications, while exploring different technologies and their trade-offs.
 
 *less bloat, more performance.*
+
 [My personal site](https://maxvwll.github.io/) is where I keep my favorite wallpapers, game clips, and whatever I’ve been listening to lately.
 
 **Languages**
